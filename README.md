@@ -39,4 +39,4 @@ Bu proje **kapalı kaynaklı (proprietary)** bir yazılımdır. Tüm hakları sa
 * Kaynak kodların, görsellerin veya derlenmiş çıktıların (APK/AAB) izinsiz kopyalanması, çoğaltılması, dağıtılması, tersine mühendislik (Reverse Engineering) işlemine tabi tutulması veya değiştirilmesi kesinlikle yasaktır.
 
 ---
-*Copyright © 2026 Dunya-IPTV. All rights reserved.*
+*Copyright © 2026 HMZSTUDIOS. All rights reserved.*
