@@ -37,7 +37,6 @@ Uygulamanın temel amacı; uzaktan alınan M3U yayın listelerini otomatik kateg
 Bu proje **kapalı kaynaklı (proprietary)** bir yazılımdır. Tüm hakları saklıdır.
 
 * Kaynak kodların, görsellerin veya derlenmiş çıktıların (APK/AAB) izinsiz kopyalanması, çoğaltılması, dağıtılması, tersine mühendislik (Reverse Engineering) işlemine tabi tutulması veya değiştirilmesi kesinlikle yasaktır.
-* Detaylı bilgi için repository içerisinde bulunan `LICENSE.txt` dosyasını inceleyebilirsiniz.
 
 ---
 *Copyright © 2026 Dunya-IPTV. All rights reserved.*
